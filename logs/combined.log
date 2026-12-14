@@ -1,0 +1,6 @@
+{"level":"info","message":"Application Started","timestamp":"2026-07-11 17:42:40"}
+{"level":"error","message":"My First Error","timestamp":"2026-07-11 17:42:40"}
+{"level":"info","message":"Application Started","timestamp":"2026-07-11 17:52:53"}
+{"level":"error","message":"My First Error","timestamp":"2026-07-11 17:52:53"}
+{"level":"warn","message":"Login Failed - Email Not Found : dsdfsf@gmail.com","timestamp":"2026-07-11 17:53:07"}
+{"level":"warn","message":"Login Failed - Email Not Found : dsdfsf@gmail.com","timestamp":"2026-07-11 17:53:34"}
